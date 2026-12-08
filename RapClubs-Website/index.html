@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808"><meta name="description" content="RapClubs — rap culture, artists, edits and creative vision.">
+<title>RAPCLUBS® — Beyond The Beat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="noise"></div><div class="scroll-progress" id="scrollProgress"></div>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">RC</span><span class="brand-word">RAP<span>CLUBS</span><small>BEYOND THE BEAT</small></span></a>
+  <nav class="desktop-nav"><a href="#about">About</a><a href="#artists">Artists</a><a href="#lab">Edit Lab</a><a href="#contact">Contact</a></nav>
+  <a class="nav-button" href="https://www.youtube.com/@RapClubs" target="_blank" rel="noreferrer"><span class="live-dot"></span> SUBSCRIBE <b>↗</b></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i></i><i></i></button>
+</header>
+<nav class="mobile-menu" id="mobileMenu"><a href="#about">About</a><a href="#artists">Artists</a><a href="#lab">Edit Lab</a><a href="#contact">Contact</a></nav>
+
+<main>
+<section class="hero section-wrap" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> INDEPENDENT RAP CULTURE / EST. ONLINE</div>
+    <h1>MORE THAN<br>A SOUND.<br><em>IT'S A MOVEMENT.</em></h1>
+    <p class="hero-lead">Welcome to <strong>RapClubs</strong> — a visual playground for rap culture. Artist stories, cinematic edits and ideas turned into something you can feel.</p>
+    <div class="hero-actions"><a class="btn primary magnetic" href="#artists">EXPLORE THE ROSTER <span>↘</span></a><a class="btn ghost" href="https://www.youtube.com/@RapClubs" target="_blank" rel="noreferrer">WATCH THE CHANNEL <span>↗</span></a></div>
+    <div class="hero-footnote"><span><b>01</b> ORIGINAL CONCEPTS</span><span><b>02</b> VISUAL STORYTELLING</span></div>
+  </div>
+  <div class="hero-stage" id="heroStage">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+    <div class="record" id="heroRecord"><div class="record-grooves"></div><div class="record-label"><span>RC</span><small>RAPCLUBS®</small></div><div class="record-hole"></div></div>
+    <div class="stage-tag tag-top"><span>✳</span> SOUND / VISION / CULTURE</div>
+    <div class="stage-tag tag-bottom"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span> BUILT DIFFERENT</div>
+    <div class="stage-cross">✳</div><div class="stage-coordinate">40° 43' 55.3"N<br>THE CULTURE NEVER SLEEPS</div>
+  </div>
+  <div class="scroll-hint"><span></span> SCROLL TO EXPLORE</div>
+</section>
+
+<section class="numbers section-wrap">
+  <div class="number-item"><strong>132<span>K</span></strong><small>COMMUNITY MEMBERS</small></div><i></i>
+  <div class="number-item"><strong>40<span>+</span></strong><small>ARTISTS TO DISCOVER</small></div><i></i>
+  <div class="number-item"><strong>100<span>%</span></strong><small>ORIGINAL IDEAS & SCRIPTS</small></div>
+  <p>ONE CREATOR.<br>ONE VISION.</p>
+</section>
+
+<section class="about section-wrap section-space" id="about">
+  <div class="section-heading reveal"><div><div class="eyebrow">THE MIND BEHIND THE EDITS / 01</div><h2>THE STORY<br>BEHIND <em>RAPCLUBS.</em></h2></div><span class="section-index">01 — ABOUT</span></div>
+  <div class="about-grid">
+    <div class="about-art reveal"><div class="poster"><div class="poster-grid"></div><div class="poster-ring"></div><div class="poster-logo">RC<span>®</span></div><div class="poster-stamp">INDEPENDENT<br>BY DESIGN</div><div class="poster-caption">CREATIVE DIRECTION<br>VISUAL CULTURE DIVISION</div></div><div class="poster-meta"><span>THE CREATOR'S SIGNATURE</span><span>● ● ● ● ●</span></div></div>
+    <div class="about-copy reveal"><div class="quote">“</div><div class="eyebrow">A ONE-PERSON CREATIVE UNIVERSE</div><h3>From a thought<br>to a whole visual world.</h3>
+      <p>I'm the creator, editor and the one-person team behind <strong>@RapClubs</strong>. Every video starts with an idea — and every script is written by me, from the first note in my notebook to the final cut.</p>
+      <p>I edit with <strong>Adobe Premiere Pro</strong> and <strong>CapCut</strong>. Some visual elements, characters and narration are created with AI tools such as <strong>Grok</strong> and <strong>Google AI</strong>. The channel's recurring character is an original character I designed with AI.</p>
+      <p>I manage the channel independently. Content is planned and published on a consistent schedule, with care taken to follow YouTube's policies and guidelines.</p>
+      <div class="signature"><span></span> INDEPENDENTLY CREATED. ALWAYS EVOLVING.</div>
+    </div>
+  </div>
+</section>
+
+<section class="artists section-wrap section-space" id="artists">
+  <div class="section-heading reveal"><div><div class="eyebrow">THE VOICES THAT SHAPED THE GAME / 02</div><h2>THE <em>ARTIST</em><br>INDEX.</h2><p class="section-sub">Legends, game-changers and new-school voices. Explore the people behind the records.</p></div><span class="section-index">02 — ROSTER</span></div>
+  <div class="artist-controls reveal"><label class="search"><span>⌕</span><input id="artistSearch" type="search" placeholder="Search artists or tracks..."></label><div class="filters" id="filters"><button class="filter active" data-filter="all">ALL <small>40</small></button><button class="filter" data-filter="alive">ALIVE</button><button class="filter" data-filter="deceased">LEGACY</button></div></div>
+  <div class="artist-grid" id="artistGrid"></div>
+  <div class="artist-footer"><span id="artistCount">40 ARTISTS</span><span>SELECT A CARD TO OPEN THE ARTIST FILE ↗</span></div>
+</section>
+
+<section class="goal">
+ <div class="goal-inner section-wrap reveal"><div><div class="eyebrow">THE NEXT MILESTONE / 03</div><h2>ROAD TO<br><em>200K.</em></h2><p>132K strong. The next chapter is being written together.</p><a href="https://www.youtube.com/@RapClubs" target="_blank" rel="noreferrer" class="text-link">BE PART OF THE STORY ↗</a></div>
+ <div class="goal-meter"><div class="goal-numbers"><span><b>132,000</b> CURRENT</span><span>TARGET <b>200,000</b></span></div><div class="track"><div class="fill" id="progressFill"><i></i></div></div><div class="goal-bottom"><b>66%</b><span>68,000 SUBSCRIBERS TO GO</span><span>LEVEL UP IN PROGRESS</span></div></div></div>
+</section>
+
+<section class="lab section-wrap section-space" id="lab">
+ <div class="section-heading reveal"><div><div class="eyebrow">TOOLS ARE NOTHING WITHOUT VISION / 04</div><h2>THE <em>EDIT</em><br>LAB.</h2><p class="section-sub">A private vault of workflows, tutorials and creative resources.</p></div><span class="section-index">04 — PRIVATE ACCESS</span></div>
+ <div class="lab-grid">
+  <article class="lab-card reveal"><div class="lab-top"><span>01 / POST-PRODUCTION</span><span class="lock">⌑</span></div><div class="software premiere">Pr</div><h3>PREMIERE PRO</h3><p>Editing workflows, timeline techniques, transitions, color and the details behind a polished cut.</p><a href="mailto:funitof@gmail.com?subject=RapClubs%20-%20Premiere%20Pro%20Access">REQUEST ACCESS <b>↗</b></a><div class="access-stamp">LOCKED / EMAIL ONLY</div></article>
+  <article class="lab-card reveal"><div class="lab-top"><span>02 / MOBILE EDITING</span><span class="lock">⌑</span></div><div class="software capcut">C</div><h3>CAPCUT</h3><p>Fast-paced edits, rhythm-driven cuts, effects and practical short-form techniques.</p><a href="mailto:funitof@gmail.com?subject=RapClubs%20-%20CapCut%20Access">REQUEST ACCESS <b>↗</b></a><div class="access-stamp">LOCKED / EMAIL ONLY</div></article>
+  <article class="lab-card reveal"><div class="lab-top"><span>03 / CREATIVE RESOURCES</span><span class="lock">⌑</span></div><div class="software assets">✳</div><h3>ASSETS VAULT</h3><p>Presets, overlays, visual elements and resources used in the creative process.</p><a href="mailto:funitof@gmail.com?subject=RapClubs%20-%20Assets%20Access">REQUEST ACCESS <b>↗</b></a><div class="access-stamp">LOCKED / EMAIL ONLY</div></article>
+ </div>
+ <p class="lab-note">✳ PRIVATE ACCESS — Email for availability and access details.</p>
+</section>
+
+<section class="contact" id="contact"><div class="contact-inner section-wrap">
+ <div class="contact-orb reveal"><span>LET'S<br>MAKE<br>NOISE.</span></div>
+ <div class="contact-copy reveal"><div class="eyebrow">GOOD IDEAS DESERVE A BIG STAGE / 05</div><h2>GOT AN IDEA?<br><em>LET'S BUILD IT.</em></h2><p>For collaborations, creative projects, business inquiries or a genuinely great idea — get in touch directly.</p><a class="btn primary" href="mailto:funitof@gmail.com?subject=RapClubs%20-%20Collaboration">START A CONVERSATION <span>↗</span></a></div>
+ <div class="email-panel reveal"><small>DIRECT LINE</small><b>funitof@gmail.com</b><button id="copyEmail">COPY EMAIL <span>▣</span></button><small class="response">RESPONSE TIME MAY VARY</small></div>
+</div></section>
+
+<section class="feedback section-wrap section-space">
+ <div class="feedback-copy reveal"><div class="eyebrow">YOUR VOICE MATTERS / 06</div><h2>DROP YOUR<br><em>THOUGHTS.</em></h2><p>Got a video idea, feedback or an artist we should feature? Send it over.</p></div>
+ <form class="feedback-form reveal" id="feedbackForm"><label>Your name / handle <input id="feedbackName" placeholder="@yourhandle"></label><label>What's it about? <select id="feedbackTopic"><option>Video idea</option><option>Feedback & suggestions</option><option>Artist recommendation</option><option>Other</option></select></label><label>Your message <textarea id="feedbackMessage" rows="4" required placeholder="Type your message..."></textarea></label><button class="btn primary" type="submit">SEND VIA EMAIL <span>↗</span></button><small>Your email app will open with the message ready to send.</small></form>
+</section>
+</main>
+<footer class="footer"><div class="footer-main section-wrap"><a class="brand" href="#home"><span class="brand-mark">RC</span><span class="brand-word">RAP<span>CLUBS</span><small>BEYOND THE BEAT</small></span></a><p>Rap is the language.<br>Visuals are the feeling.</p><a class="footer-yt" href="https://www.youtube.com/@RapClubs" target="_blank" rel="noreferrer">YOUTUBE CHANNEL ↗</a></div><div class="footer-bottom section-wrap"><span>© 2026 RAPCLUBS® — ALL RIGHTS RESERVED</span><span>ONE CREATOR. ONE VISION.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+<dialog class="artist-dialog" id="artistDialog"><button class="dialog-close" id="dialogClose">×</button><div id="dialogContent"></div></dialog><div class="toast" id="toast">EMAIL COPIED ✓</div>
+<script src="app.js"></script>
+</body></html>
